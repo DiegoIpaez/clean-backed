@@ -1,5 +1,8 @@
 import { join } from 'node:path';
+import cors from 'cors';
 import { Router } from 'express';
+import helmet from 'helmet';
+import morgan from 'morgan';
 import { createPaymentsModule } from './payments/presentation/payments.composition.ts';
 import { createProductsModule } from './products/presentation/products.composition.ts';
 import { createExpressApp } from './server/presentation/config/express.config.ts';
@@ -17,6 +20,10 @@ export function createApp() {
   const clock = new SystemClock();
 
   const router = Router();
+
+  router.use(cors());
+  router.use(helmet());
+  router.use(morgan('dev'));
 
   router.use('/', createPublicRouter());
   router.use('/users', createUsersModule({ db, idGenerator }));

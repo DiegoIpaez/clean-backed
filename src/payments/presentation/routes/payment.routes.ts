@@ -36,12 +36,9 @@ export function createPaymentsRouter(
   });
 
   router.all('/', (_request, response) => {
-    response
-      .set('Allow', 'GET, POST')
-      .status(405)
-      .json({
-        error: 'Método no permitido',
-      });
+    response.set('Allow', 'GET, POST').status(405).json({
+      error: 'Método no permitido',
+    });
   });
 
   return router;
