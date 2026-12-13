@@ -1,10 +1,10 @@
-import { ConflictError } from '../../../shared/domain/errors/domain.errors.ts';
-import type { IdGenerator } from '../../../shared/domain/services/id-generator.ts';
+import { ConflictError } from '#shared/domain/errors/domain.errors.ts';
+import type { IdGenerator } from '#shared/domain/services/id-generator.ts';
 import {
   type CreateUserData,
   User,
-} from './../../domain/entities/user.entity.ts';
-import type { UserRepository } from '../../domain/repositories/user.repository.ts';
+} from '#users/domain/entities/user.entity.ts';
+import type { UserRepository } from '#users/domain/repositories/user.repository.ts';
 
 export class RegisterUserUseCase {
   private readonly repository: UserRepository;

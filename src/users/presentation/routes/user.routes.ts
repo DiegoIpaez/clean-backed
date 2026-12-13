@@ -1,9 +1,9 @@
 import { json, Router } from 'express';
-import { requireJson } from '../../../server/presentation/http/require-json.ts';
-import { validateBody } from '../../../server/presentation/http/validate-body.ts';
-import type { FindUserByEmailController } from '../controllers/find-user-by-email.controller.ts';
-import type { RegisterUserController } from '../controllers/register-user.controller.ts';
-import { registerUserSchema } from '../schemas/register-user.schema.ts';
+import { requireJson } from '#server/presentation/http/require-json.ts';
+import { validateBody } from '#server/presentation/http/validate-body.ts';
+import type { FindUserByEmailController } from '#users/presentation/controllers/find-user-by-email.controller.ts';
+import type { RegisterUserController } from '#users/presentation/controllers/register-user.controller.ts';
+import { registerUserSchema } from '#users/presentation/schemas/register-user.schema.ts';
 
 export function createUsersRouter(
   registerUserController: RegisterUserController,

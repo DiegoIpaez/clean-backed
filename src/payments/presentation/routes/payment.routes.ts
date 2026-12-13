@@ -1,10 +1,10 @@
 import { json, Router } from 'express';
-import { requireJson } from '../../../server/presentation/http/require-json.ts';
-import { validateBody } from '../../../server/presentation/http/validate-body.ts';
-import type { CreatePaymentController } from '../controllers/create-payment.controller.ts';
-import type { FindAllPaymentsController } from '../controllers/find-all-payments.controller.ts';
-import type { FindPaymentByIdController } from '../controllers/find-payment-by-id.controller.ts';
-import { createPaymentSchema } from '../schemas/create-payment.schema.ts';
+import type { CreatePaymentController } from '#payments/presentation/controllers/create-payment.controller.ts';
+import type { FindAllPaymentsController } from '#payments/presentation/controllers/find-all-payments.controller.ts';
+import type { FindPaymentByIdController } from '#payments/presentation/controllers/find-payment-by-id.controller.ts';
+import { createPaymentSchema } from '#payments/presentation/schemas/create-payment.schema.ts';
+import { requireJson } from '#server/presentation/http/require-json.ts';
+import { validateBody } from '#server/presentation/http/validate-body.ts';
 
 export function createPaymentsRouter(
   createPaymentController: CreatePaymentController,

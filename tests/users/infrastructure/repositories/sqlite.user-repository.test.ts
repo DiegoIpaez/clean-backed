@@ -1,8 +1,8 @@
 import Database from 'better-sqlite3';
 import { describe, expect, test } from 'vitest';
-import { ConflictError } from '../../../../src/shared/domain/errors/domain.errors.ts';
-import { User } from '../../../../src/users/domain/entities/user.entity.ts';
-import { SqliteUserRepository } from '../../../../src/users/infrastructure/repositories/sqlite.user-repository.ts';
+import { ConflictError } from '#shared/domain/errors/domain.errors.ts';
+import { User } from '#users/domain/entities/user.entity.ts';
+import { SqliteUserRepository } from '#users/infrastructure/repositories/sqlite.user-repository.ts';
 
 const ana = (name: string, id = '3f2b8c1e-4d5a-4b6c-8d7e-9f0a1b2c3d4e') =>
   User.create({ id, name, email: 'ana@example.com' });

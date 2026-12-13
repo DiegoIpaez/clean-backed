@@ -1,8 +1,8 @@
 import Database from 'better-sqlite3';
 import { describe, expect, test } from 'vitest';
-import { Product } from '../../../../src/products/domain/entities/product.entity.ts';
-import { SqliteProductRepository } from '../../../../src/products/infrastructure/repositories/sqlite.product-repository.ts';
-import { ConflictError } from '../../../../src/shared/domain/errors/domain.errors.ts';
+import { Product } from '#products/domain/entities/product.entity.ts';
+import { SqliteProductRepository } from '#products/infrastructure/repositories/sqlite.product-repository.ts';
+import { ConflictError } from '#shared/domain/errors/domain.errors.ts';
 
 const product = (name: string, id = '3f2b8c1e-4d5a-4b6c-8d7e-9f0a1b2c3d4e') =>
   Product.create({

@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest';
-import { SystemClock } from '../../../../src/shared/infrastructure/clock/system.clock.ts';
+import { SystemClock } from '#shared/infrastructure/clock/system.clock.ts';
 
 describe('SystemClock', () => {
   test('devuelve la fecha actual del sistema', () => {

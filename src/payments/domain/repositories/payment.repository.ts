@@ -1,4 +1,4 @@
-import type { Payment } from '../entities/payment.entity.ts';
+import type { Payment } from '#payments/domain/entities/payment.entity.ts';
 
 export interface PaymentRepository {
   findById(id: string): Promise<Payment | undefined>;

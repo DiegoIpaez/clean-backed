@@ -1,6 +1,6 @@
-import { ConflictError } from '../../../shared/domain/errors/domain.errors.ts';
-import type { Payment } from '../../domain/entities/payment.entity.ts';
-import type { PaymentRepository } from '../../domain/repositories/payment.repository.ts';
+import type { Payment } from '#payments/domain/entities/payment.entity.ts';
+import type { PaymentRepository } from '#payments/domain/repositories/payment.repository.ts';
+import { ConflictError } from '#shared/domain/errors/domain.errors.ts';
 
 export class InMemoryPaymentRepository implements PaymentRepository {
   private readonly payments = new Map<string, Payment>();

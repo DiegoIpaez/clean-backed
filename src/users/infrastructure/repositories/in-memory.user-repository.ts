@@ -1,6 +1,6 @@
-import { ConflictError } from '../../../shared/domain/errors/domain.errors.ts';
-import type { User } from '../../domain/entities/user.entity.ts';
-import type { UserRepository } from './../../domain/repositories/user.repository.ts';
+import { ConflictError } from '#shared/domain/errors/domain.errors.ts';
+import type { User } from '#users/domain/entities/user.entity.ts';
+import type { UserRepository } from '#users/domain/repositories/user.repository.ts';
 
 export class InMemoryUserRepository implements UserRepository {
   private readonly users = new Map<string, User>();

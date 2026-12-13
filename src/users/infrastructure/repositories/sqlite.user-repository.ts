@@ -1,7 +1,7 @@
 import Database from 'better-sqlite3';
-import { ConflictError } from '../../../shared/domain/errors/domain.errors.ts';
-import { User, type UserRole } from '../../domain/entities/user.entity.ts';
-import type { UserRepository } from './../../domain/repositories/user.repository.ts';
+import { ConflictError } from '#shared/domain/errors/domain.errors.ts';
+import { User, type UserRole } from '#users/domain/entities/user.entity.ts';
+import type { UserRepository } from '#users/domain/repositories/user.repository.ts';
 
 interface UserRow {
   id: string;

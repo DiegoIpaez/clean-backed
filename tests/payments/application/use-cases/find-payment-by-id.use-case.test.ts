@@ -1,8 +1,8 @@
 import { beforeEach, describe, expect, test } from 'vitest';
-import { FindPaymentByIdUseCase } from '../../../../src/payments/application/use-cases/find-payment-by-id.use-case.ts';
-import { Payment } from '../../../../src/payments/domain/entities/payment.entity.ts';
-import { InMemoryPaymentRepository } from '../../../../src/payments/infrastructure/repositories/in-memory.payment-repository.ts';
-import { NotFoundError } from '../../../../src/shared/domain/errors/domain.errors.ts';
+import { FindPaymentByIdUseCase } from '#payments/application/use-cases/find-payment-by-id.use-case.ts';
+import { Payment } from '#payments/domain/entities/payment.entity.ts';
+import { InMemoryPaymentRepository } from '#payments/infrastructure/repositories/in-memory.payment-repository.ts';
+import { NotFoundError } from '#shared/domain/errors/domain.errors.ts';
 
 const id = '3f2b8c1e-4d5a-4b6c-8d7e-9f0a1b2c3d4e';
 

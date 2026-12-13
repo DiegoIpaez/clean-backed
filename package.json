@@ -2,6 +2,9 @@
   "name": "clean-backend",
   "version": "1.0.0",
   "type": "module",
+  "imports": {
+    "#*": "./src/*"
+  },
   "scripts": {
     "start": "node src/main.ts",
     "dev": "node --watch src/main.ts",

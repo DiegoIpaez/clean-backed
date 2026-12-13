@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest';
-import { Payment } from '../../../../src/payments/domain/entities/payment.entity.ts';
-import { ValidationError } from '../../../../src/shared/domain/errors/domain.errors.ts';
+import { Payment } from '#payments/domain/entities/payment.entity.ts';
+import { ValidationError } from '#shared/domain/errors/domain.errors.ts';
 
 const id = '3f2b8c1e-4d5a-4b6c-8d7e-9f0a1b2c3d4e';
 const customerId = '7c9e6679-7425-40de-944b-e07fc1f90ae7';

@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, test } from 'vitest';
-import { FindAllPaymentsUseCase } from '../../../../src/payments/application/use-cases/find-all-payments.use-case.ts';
-import { Payment } from '../../../../src/payments/domain/entities/payment.entity.ts';
-import { InMemoryPaymentRepository } from '../../../../src/payments/infrastructure/repositories/in-memory.payment-repository.ts';
+import { FindAllPaymentsUseCase } from '#payments/application/use-cases/find-all-payments.use-case.ts';
+import { Payment } from '#payments/domain/entities/payment.entity.ts';
+import { InMemoryPaymentRepository } from '#payments/infrastructure/repositories/in-memory.payment-repository.ts';
 
 const payment = (id: string, reference: string) =>
   Payment.create({

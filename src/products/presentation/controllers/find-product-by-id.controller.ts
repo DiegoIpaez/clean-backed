@@ -1,4 +1,4 @@
-import type { FindProductByIdUseCase } from '../../application/use-cases/find-product-by-id.use-case.ts';
+import type { FindProductByIdUseCase } from '#products/application/use-cases/find-product-by-id.use-case.ts';
 
 export class FindProductByIdController {
   private readonly findProductByIdUseCase: FindProductByIdUseCase;

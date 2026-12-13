@@ -1,5 +1,5 @@
-import type { CreateProductUseCase } from '../../application/use-cases/create-product.use-case.ts';
-import type { CreateProductInput } from '../schemas/create-product.schema.ts';
+import type { CreateProductUseCase } from '#products/application/use-cases/create-product.use-case.ts';
+import type { CreateProductInput } from '#products/presentation/schemas/create-product.schema.ts';
 
 export class CreateProductController {
   private readonly createProductUseCase: CreateProductUseCase;

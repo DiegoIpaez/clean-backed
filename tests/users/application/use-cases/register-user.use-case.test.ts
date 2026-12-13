@@ -2,11 +2,11 @@ import { beforeEach, describe, expect, test, vi } from 'vitest';
 import {
   ConflictError,
   ValidationError,
-} from '../../../../src/shared/domain/errors/domain.errors.ts';
-import type { IdGenerator } from '../../../../src/shared/domain/services/id-generator.ts';
-import { RegisterUserUseCase } from '../../../../src/users/application/use-cases/register-user.use-case.ts';
-import { User } from '../../../../src/users/domain/entities/user.entity.ts';
-import { InMemoryUserRepository } from '../../../../src/users/infrastructure/repositories/in-memory.user-repository.ts';
+} from '#shared/domain/errors/domain.errors.ts';
+import type { IdGenerator } from '#shared/domain/services/id-generator.ts';
+import { RegisterUserUseCase } from '#users/application/use-cases/register-user.use-case.ts';
+import { User } from '#users/domain/entities/user.entity.ts';
+import { InMemoryUserRepository } from '#users/infrastructure/repositories/in-memory.user-repository.ts';
 
 class FixedIdGenerator implements IdGenerator {
   private readonly id: string;

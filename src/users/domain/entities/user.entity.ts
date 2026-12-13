@@ -1,5 +1,5 @@
-import { ValidationError } from './../../../shared/domain/errors/domain.errors.ts';
-import { isUuid } from '../../../shared/domain/validators/uuid.ts';
+import { ValidationError } from '#shared/domain/errors/domain.errors.ts';
+import { isUuid } from '#shared/domain/validators/uuid.ts';
 
 const userRoles = ['user', 'admin', 'sales'] as const;
 export type UserRole = (typeof userRoles)[number];

@@ -1,10 +1,10 @@
 import Database from 'better-sqlite3';
-import { ConflictError } from '../../../shared/domain/errors/domain.errors.ts';
 import {
   Payment,
   type PaymentStatus,
-} from '../../domain/entities/payment.entity.ts';
-import type { PaymentRepository } from '../../domain/repositories/payment.repository.ts';
+} from '#payments/domain/entities/payment.entity.ts';
+import type { PaymentRepository } from '#payments/domain/repositories/payment.repository.ts';
+import { ConflictError } from '#shared/domain/errors/domain.errors.ts';
 
 interface PaymentRow {
   id: string;

@@ -1,5 +1,5 @@
-import type { RegisterUserUseCase } from '../../application/use-cases/register-user.use-case.ts';
-import type { RegisterUserInput } from '../schemas/register-user.schema.ts';
+import type { RegisterUserUseCase } from '#users/application/use-cases/register-user.use-case.ts';
+import type { RegisterUserInput } from '#users/presentation/schemas/register-user.schema.ts';
 
 export class RegisterUserController {
   private readonly registerUserUseCase: RegisterUserUseCase;

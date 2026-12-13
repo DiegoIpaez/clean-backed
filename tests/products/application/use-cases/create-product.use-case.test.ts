@@ -1,12 +1,12 @@
 import { beforeEach, describe, expect, test, vi } from 'vitest';
-import { CreateProductUseCase } from '../../../../src/products/application/use-cases/create-product.use-case.ts';
-import { Product } from '../../../../src/products/domain/entities/product.entity.ts';
-import { InMemoryProductRepository } from '../../../../src/products/infrastructure/repositories/in-memory.product-repository.ts';
+import { CreateProductUseCase } from '#products/application/use-cases/create-product.use-case.ts';
+import { Product } from '#products/domain/entities/product.entity.ts';
+import { InMemoryProductRepository } from '#products/infrastructure/repositories/in-memory.product-repository.ts';
 import {
   ConflictError,
   ValidationError,
-} from '../../../../src/shared/domain/errors/domain.errors.ts';
-import type { IdGenerator } from '../../../../src/shared/domain/services/id-generator.ts';
+} from '#shared/domain/errors/domain.errors.ts';
+import type { IdGenerator } from '#shared/domain/services/id-generator.ts';
 
 class SequentialIdGenerator implements IdGenerator {
   private readonly ids: string[];

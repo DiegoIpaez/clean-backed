@@ -1,8 +1,8 @@
 import Database from 'better-sqlite3';
 import { describe, expect, test } from 'vitest';
-import { Payment } from '../../../../src/payments/domain/entities/payment.entity.ts';
-import { SqlitePaymentRepository } from '../../../../src/payments/infrastructure/repositories/sqlite.payment-repository.ts';
-import { ConflictError } from '../../../../src/shared/domain/errors/domain.errors.ts';
+import { Payment } from '#payments/domain/entities/payment.entity.ts';
+import { SqlitePaymentRepository } from '#payments/infrastructure/repositories/sqlite.payment-repository.ts';
+import { ConflictError } from '#shared/domain/errors/domain.errors.ts';
 
 const payment = (
   reference: string,

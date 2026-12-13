@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest';
-import { isHttpUrl } from '../../../../src/shared/domain/validators/url.ts';
+import { isHttpUrl } from '#shared/domain/validators/url.ts';
 
 describe('isHttpUrl', () => {
   test.each([

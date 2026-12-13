@@ -1,4 +1,4 @@
-import type { Product } from '../entities/product.entity.ts';
+import type { Product } from '#products/domain/entities/product.entity.ts';
 
 export interface ProductRepository {
   findById(id: string): Promise<Product | undefined>;

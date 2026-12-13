@@ -1,10 +1,10 @@
 import { json, Router } from 'express';
-import { requireJson } from '../../../server/presentation/http/require-json.ts';
-import { validateBody } from '../../../server/presentation/http/validate-body.ts';
-import type { CreateProductController } from '../controllers/create-product.controller.ts';
-import type { FindAllProductsController } from '../controllers/find-all-products.controller.ts';
-import type { FindProductByIdController } from '../controllers/find-product-by-id.controller.ts';
-import { createProductSchema } from '../schemas/create-product.schema.ts';
+import type { CreateProductController } from '#products/presentation/controllers/create-product.controller.ts';
+import type { FindAllProductsController } from '#products/presentation/controllers/find-all-products.controller.ts';
+import type { FindProductByIdController } from '#products/presentation/controllers/find-product-by-id.controller.ts';
+import { createProductSchema } from '#products/presentation/schemas/create-product.schema.ts';
+import { requireJson } from '#server/presentation/http/require-json.ts';
+import { validateBody } from '#server/presentation/http/validate-body.ts';
 
 export function createProductsRouter(
   createProductController: CreateProductController,

@@ -1,14 +1,14 @@
 import type Database from 'better-sqlite3';
 import type { Router } from 'express';
-import type { IdGenerator } from '../../shared/domain/services/id-generator.ts';
-import { CreateProductUseCase } from '../application/use-cases/create-product.use-case.ts';
-import { FindAllProductsUseCase } from '../application/use-cases/find-all-products.use-case.ts';
-import { FindProductByIdUseCase } from '../application/use-cases/find-product-by-id.use-case.ts';
-import { SqliteProductRepository } from '../infrastructure/repositories/sqlite.product-repository.ts';
-import { CreateProductController } from './controllers/create-product.controller.ts';
-import { FindAllProductsController } from './controllers/find-all-products.controller.ts';
-import { FindProductByIdController } from './controllers/find-product-by-id.controller.ts';
-import { createProductsRouter } from './routes/product.routes.ts';
+import { CreateProductUseCase } from '#products/application/use-cases/create-product.use-case.ts';
+import { FindAllProductsUseCase } from '#products/application/use-cases/find-all-products.use-case.ts';
+import { FindProductByIdUseCase } from '#products/application/use-cases/find-product-by-id.use-case.ts';
+import { SqliteProductRepository } from '#products/infrastructure/repositories/sqlite.product-repository.ts';
+import { CreateProductController } from '#products/presentation/controllers/create-product.controller.ts';
+import { FindAllProductsController } from '#products/presentation/controllers/find-all-products.controller.ts';
+import { FindProductByIdController } from '#products/presentation/controllers/find-product-by-id.controller.ts';
+import { createProductsRouter } from '#products/presentation/routes/product.routes.ts';
+import type { IdGenerator } from '#shared/domain/services/id-generator.ts';
 
 interface ProductsModuleDeps {
   db: Database.Database;

@@ -1,10 +1,10 @@
-import { ConflictError } from '../../../shared/domain/errors/domain.errors.ts';
-import type { IdGenerator } from '../../../shared/domain/services/id-generator.ts';
 import {
   type CreateProductData,
   Product,
-} from '../../domain/entities/product.entity.ts';
-import type { ProductRepository } from '../../domain/repositories/product.repository.ts';
+} from '#products/domain/entities/product.entity.ts';
+import type { ProductRepository } from '#products/domain/repositories/product.repository.ts';
+import { ConflictError } from '#shared/domain/errors/domain.errors.ts';
+import type { IdGenerator } from '#shared/domain/services/id-generator.ts';
 
 export class CreateProductUseCase {
   private readonly repository: ProductRepository;

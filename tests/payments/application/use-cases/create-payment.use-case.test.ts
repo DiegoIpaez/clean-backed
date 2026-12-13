@@ -1,13 +1,13 @@
 import { beforeEach, describe, expect, test, vi } from 'vitest';
-import { CreatePaymentUseCase } from '../../../../src/payments/application/use-cases/create-payment.use-case.ts';
-import { Payment } from '../../../../src/payments/domain/entities/payment.entity.ts';
-import { InMemoryPaymentRepository } from '../../../../src/payments/infrastructure/repositories/in-memory.payment-repository.ts';
+import { CreatePaymentUseCase } from '#payments/application/use-cases/create-payment.use-case.ts';
+import { Payment } from '#payments/domain/entities/payment.entity.ts';
+import { InMemoryPaymentRepository } from '#payments/infrastructure/repositories/in-memory.payment-repository.ts';
 import {
   ConflictError,
   ValidationError,
-} from '../../../../src/shared/domain/errors/domain.errors.ts';
-import type { Clock } from '../../../../src/shared/domain/services/clock.ts';
-import type { IdGenerator } from '../../../../src/shared/domain/services/id-generator.ts';
+} from '#shared/domain/errors/domain.errors.ts';
+import type { Clock } from '#shared/domain/services/clock.ts';
+import type { IdGenerator } from '#shared/domain/services/id-generator.ts';
 
 class SequentialIdGenerator implements IdGenerator {
   private readonly ids: string[];

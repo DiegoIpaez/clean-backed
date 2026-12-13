@@ -1,7 +1,7 @@
 import Database from 'better-sqlite3';
-import { ConflictError } from '../../../shared/domain/errors/domain.errors.ts';
-import { Product } from '../../domain/entities/product.entity.ts';
-import type { ProductRepository } from '../../domain/repositories/product.repository.ts';
+import { Product } from '#products/domain/entities/product.entity.ts';
+import type { ProductRepository } from '#products/domain/repositories/product.repository.ts';
+import { ConflictError } from '#shared/domain/errors/domain.errors.ts';
 
 interface ProductRow {
   id: string;

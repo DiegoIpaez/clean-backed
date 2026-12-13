@@ -1,5 +1,5 @@
-import type { CreatePaymentUseCase } from '../../application/use-cases/create-payment.use-case.ts';
-import type { CreatePaymentInput } from '../schemas/create-payment.schema.ts';
+import type { CreatePaymentUseCase } from '#payments/application/use-cases/create-payment.use-case.ts';
+import type { CreatePaymentInput } from '#payments/presentation/schemas/create-payment.schema.ts';
 
 export class CreatePaymentController {
   private readonly createPaymentUseCase: CreatePaymentUseCase;

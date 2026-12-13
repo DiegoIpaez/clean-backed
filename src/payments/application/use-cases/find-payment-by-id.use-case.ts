@@ -1,6 +1,6 @@
-import { NotFoundError } from '../../../shared/domain/errors/domain.errors.ts';
-import { Payment } from '../../domain/entities/payment.entity.ts';
-import type { PaymentRepository } from '../../domain/repositories/payment.repository.ts';
+import { Payment } from '#payments/domain/entities/payment.entity.ts';
+import type { PaymentRepository } from '#payments/domain/repositories/payment.repository.ts';
+import { NotFoundError } from '#shared/domain/errors/domain.errors.ts';
 
 export class FindPaymentByIdUseCase {
   private readonly repository: PaymentRepository;

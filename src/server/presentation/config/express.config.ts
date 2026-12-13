@@ -1,6 +1,6 @@
 import type { Router } from 'express';
 import express from 'express';
-import { errorHandler } from '../http/error-handler.ts';
+import { errorHandler } from '#server/presentation/http/error-handler.ts';
 
 export function createExpressApp(router: Router) {
   const app = express();

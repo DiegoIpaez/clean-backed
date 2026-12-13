@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest';
-import { Product } from '../../../../src/products/domain/entities/product.entity.ts';
-import { ValidationError } from '../../../../src/shared/domain/errors/domain.errors.ts';
+import { Product } from '#products/domain/entities/product.entity.ts';
+import { ValidationError } from '#shared/domain/errors/domain.errors.ts';
 
 const id = '3f2b8c1e-4d5a-4b6c-8d7e-9f0a1b2c3d4e';
 const image = 'https://cdn.example.com/teclado.png';

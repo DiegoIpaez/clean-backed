@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest';
-import { Payment } from '../../../../src/payments/domain/entities/payment.entity.ts';
-import { InMemoryPaymentRepository } from '../../../../src/payments/infrastructure/repositories/in-memory.payment-repository.ts';
-import { ConflictError } from '../../../../src/shared/domain/errors/domain.errors.ts';
+import { Payment } from '#payments/domain/entities/payment.entity.ts';
+import { InMemoryPaymentRepository } from '#payments/infrastructure/repositories/in-memory.payment-repository.ts';
+import { ConflictError } from '#shared/domain/errors/domain.errors.ts';
 
 const payment = (
   reference: string,

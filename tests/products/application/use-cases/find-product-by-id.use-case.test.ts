@@ -1,8 +1,8 @@
 import { beforeEach, describe, expect, test } from 'vitest';
-import { FindProductByIdUseCase } from '../../../../src/products/application/use-cases/find-product-by-id.use-case.ts';
-import { Product } from '../../../../src/products/domain/entities/product.entity.ts';
-import { InMemoryProductRepository } from '../../../../src/products/infrastructure/repositories/in-memory.product-repository.ts';
-import { NotFoundError } from '../../../../src/shared/domain/errors/domain.errors.ts';
+import { FindProductByIdUseCase } from '#products/application/use-cases/find-product-by-id.use-case.ts';
+import { Product } from '#products/domain/entities/product.entity.ts';
+import { InMemoryProductRepository } from '#products/infrastructure/repositories/in-memory.product-repository.ts';
+import { NotFoundError } from '#shared/domain/errors/domain.errors.ts';
 
 const id = '3f2b8c1e-4d5a-4b6c-8d7e-9f0a1b2c3d4e';
 

@@ -1,4 +1,4 @@
-import type { FindUserByEmailUseCase } from '../../application/use-cases/find-user-by-email.use-case.ts';
+import type { FindUserByEmailUseCase } from '#users/application/use-cases/find-user-by-email.use-case.ts';
 
 export class FindUserByEmailController {
   private readonly findUserByEmailUseCase: FindUserByEmailUseCase;

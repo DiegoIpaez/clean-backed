@@ -1,5 +1,5 @@
-import type { Payment } from '../../domain/entities/payment.entity.ts';
-import type { PaymentRepository } from '../../domain/repositories/payment.repository.ts';
+import type { Payment } from '#payments/domain/entities/payment.entity.ts';
+import type { PaymentRepository } from '#payments/domain/repositories/payment.repository.ts';
 
 export class FindAllPaymentsUseCase {
   private readonly repository: PaymentRepository;

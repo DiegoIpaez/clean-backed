@@ -3,7 +3,7 @@ import {
   ConflictError,
   NotFoundError,
   ValidationError,
-} from '../../../shared/domain/errors/domain.errors.ts';
+} from '#shared/domain/errors/domain.errors.ts';
 
 export const errorHandler: ErrorRequestHandler = (
   error: unknown,

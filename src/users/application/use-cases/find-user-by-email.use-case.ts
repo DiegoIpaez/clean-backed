@@ -1,6 +1,6 @@
-import { NotFoundError } from '../../../shared/domain/errors/domain.errors.ts';
-import { User } from './../../domain/entities/user.entity.ts';
-import type { UserRepository } from '../../domain/repositories/user.repository.ts';
+import { NotFoundError } from '#shared/domain/errors/domain.errors.ts';
+import { User } from '#users/domain/entities/user.entity.ts';
+import type { UserRepository } from '#users/domain/repositories/user.repository.ts';
 
 export class FindUserByEmailUseCase {
   private readonly repository: UserRepository;

@@ -1,5 +1,5 @@
-import type { Product } from '../../domain/entities/product.entity.ts';
-import type { ProductRepository } from '../../domain/repositories/product.repository.ts';
+import type { Product } from '#products/domain/entities/product.entity.ts';
+import type { ProductRepository } from '#products/domain/repositories/product.repository.ts';
 
 export class FindAllProductsUseCase {
   private readonly repository: ProductRepository;

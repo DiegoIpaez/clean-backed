@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, test } from 'vitest';
-import { FindAllProductsUseCase } from '../../../../src/products/application/use-cases/find-all-products.use-case.ts';
-import { Product } from '../../../../src/products/domain/entities/product.entity.ts';
-import { InMemoryProductRepository } from '../../../../src/products/infrastructure/repositories/in-memory.product-repository.ts';
+import { FindAllProductsUseCase } from '#products/application/use-cases/find-all-products.use-case.ts';
+import { Product } from '#products/domain/entities/product.entity.ts';
+import { InMemoryProductRepository } from '#products/infrastructure/repositories/in-memory.product-repository.ts';
 
 const product = (id: string, name: string) =>
   Product.create({

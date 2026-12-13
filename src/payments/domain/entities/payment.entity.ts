@@ -1,5 +1,5 @@
-import { ValidationError } from '../../../shared/domain/errors/domain.errors.ts';
-import { isUuid } from '../../../shared/domain/validators/uuid.ts';
+import { ValidationError } from '#shared/domain/errors/domain.errors.ts';
+import { isUuid } from '#shared/domain/validators/uuid.ts';
 
 const paymentStatuses = ['pending', 'completed', 'failed', 'refunded'] as const;
 export type PaymentStatus = (typeof paymentStatuses)[number];

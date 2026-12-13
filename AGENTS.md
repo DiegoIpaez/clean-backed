@@ -75,7 +75,7 @@ Si un caso de uso necesita otra dependencia externa (hash de contraseñas, gener
 ## Restricciones de TypeScript (tsconfig)
 
 - `verbatimModuleSyntax`: usa `import type` para todo lo que sea solo tipo (interfaces, tipos).
-- `allowImportingTsExtensions`: las importaciones relativas **siempre** llevan la extensión `.ts`.
+- `allowImportingTsExtensions`: **toda** importación interna lleva la extensión `.ts`.
 - `erasableSyntaxOnly`: **no** uses parameter properties (`constructor(private repo: X)`), `enum` ni `namespace`. Declara el campo y asígnalo en el constructor:
 
 ```ts
@@ -89,6 +89,23 @@ export class RegisterUserUseCase {
 ```
 
 - `strict` activado.
+
+## Imports internos
+
+Todo lo que está en `src/` se importa con los subpath imports de Node, declarados en `package.json`:
+
+```json
+"imports": {
+  "#*": "./src/*"
+}
+```
+
+- **Nunca `../`.** Todo import que cruce de carpeta usa `#<ruta desde src/>` y conserva la extensión `.ts`:
+  - `'../../../shared/domain/errors/domain.errors.ts'` → `'#shared/domain/errors/domain.errors.ts'`
+  - `'./controllers/register-user.controller.ts'` → `'#users/presentation/controllers/register-user.controller.ts'`
+- **Único caso relativo:** archivos hermanos de la misma carpeta, con `./` y extensión `.ts` (p. ej. `src/main.ts` → `'./app.composition.ts'`).
+- Los `#` los resuelve Node en runtime (sin loader), TypeScript con `moduleResolution: nodenext` y Vitest con Vite. No hace falta `paths` en `tsconfig` ni `resolve.alias` en `vitest.config.ts`.
+- Los paquetes externos (`express`, `zod`, `vitest`, …) se importan por nombre, sin prefijo.
 
 ## Patrones por capa
 
@@ -120,7 +137,7 @@ export class RegisterUserUseCase {
 
 - Vitest; importa `describe`, `test`, `expect`, `beforeEach`, etc. **desde `'vitest'`** (no desde `node:test`).
 - Ubicación: `tests/` espejo de `src/` (p. ej. `src/users/domain/entities/user.entity.ts` → `tests/users/domain/entities/user.entity.test.ts`).
-- Importa desde `src` con rutas relativas y extensión `.ts`.
+- Importa desde `src` con el prefijo `#` y extensión `.ts` (p. ej. `'#users/domain/entities/user.entity.ts'`).
 - Nombres de `describe` con el nombre de la clase; nombres de `test` en español, describiendo el comportamiento (`'lanza ConflictError si el email ya está registrado'`).
 - Usa `test.each` para variaciones de entrada.
 - Cada clase nueva (entidad, caso de uso, repositorio) va acompañada de su prueba.

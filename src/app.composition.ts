@@ -3,14 +3,14 @@ import cors from 'cors';
 import { Router } from 'express';
 import helmet from 'helmet';
 import morgan from 'morgan';
-import { createPaymentsModule } from './payments/presentation/payments.composition.ts';
-import { createProductsModule } from './products/presentation/products.composition.ts';
-import { createExpressApp } from './server/presentation/config/express.config.ts';
-import { createPublicRouter } from './server/presentation/routes/public.routes.ts';
-import { SystemClock } from './shared/infrastructure/clock/system.clock.ts';
-import { createSqliteDatabase } from './shared/infrastructure/database/sqlite.database.ts';
-import { CryptoIdGenerator } from './shared/infrastructure/ids/crypto.id-generator.ts';
-import { createUsersModule } from './users/presentation/users.composition.ts';
+import { createPaymentsModule } from '#payments/presentation/payments.composition.ts';
+import { createProductsModule } from '#products/presentation/products.composition.ts';
+import { createExpressApp } from '#server/presentation/config/express.config.ts';
+import { createPublicRouter } from '#server/presentation/routes/public.routes.ts';
+import { SystemClock } from '#shared/infrastructure/clock/system.clock.ts';
+import { createSqliteDatabase } from '#shared/infrastructure/database/sqlite.database.ts';
+import { CryptoIdGenerator } from '#shared/infrastructure/ids/crypto.id-generator.ts';
+import { createUsersModule } from '#users/presentation/users.composition.ts';
 
 export function createApp() {
   const db = createSqliteDatabase(

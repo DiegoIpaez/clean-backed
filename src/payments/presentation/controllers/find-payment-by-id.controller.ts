@@ -1,4 +1,4 @@
-import type { FindPaymentByIdUseCase } from '../../application/use-cases/find-payment-by-id.use-case.ts';
+import type { FindPaymentByIdUseCase } from '#payments/application/use-cases/find-payment-by-id.use-case.ts';
 
 export class FindPaymentByIdController {
   private readonly findPaymentByIdUseCase: FindPaymentByIdUseCase;

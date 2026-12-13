@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest';
-import { isUuid } from '../../../../src/shared/domain/validators/uuid.ts';
+import { isUuid } from '#shared/domain/validators/uuid.ts';
 
 describe('isUuid', () => {
   test('acepta un UUID válido', () => {

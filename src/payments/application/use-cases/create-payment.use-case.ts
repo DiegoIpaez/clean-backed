@@ -1,11 +1,11 @@
-import { ConflictError } from '../../../shared/domain/errors/domain.errors.ts';
-import type { Clock } from '../../../shared/domain/services/clock.ts';
-import type { IdGenerator } from '../../../shared/domain/services/id-generator.ts';
 import {
   type CreatePaymentData,
   Payment,
-} from '../../domain/entities/payment.entity.ts';
-import type { PaymentRepository } from '../../domain/repositories/payment.repository.ts';
+} from '#payments/domain/entities/payment.entity.ts';
+import type { PaymentRepository } from '#payments/domain/repositories/payment.repository.ts';
+import { ConflictError } from '#shared/domain/errors/domain.errors.ts';
+import type { Clock } from '#shared/domain/services/clock.ts';
+import type { IdGenerator } from '#shared/domain/services/id-generator.ts';
 
 export class CreatePaymentUseCase {
   private readonly repository: PaymentRepository;

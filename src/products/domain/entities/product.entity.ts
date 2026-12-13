@@ -1,6 +1,6 @@
-import { ValidationError } from '../../../shared/domain/errors/domain.errors.ts';
-import { isHttpUrl } from '../../../shared/domain/validators/url.ts';
-import { isUuid } from '../../../shared/domain/validators/uuid.ts';
+import { ValidationError } from '#shared/domain/errors/domain.errors.ts';
+import { isHttpUrl } from '#shared/domain/validators/url.ts';
+import { isUuid } from '#shared/domain/validators/uuid.ts';
 
 export interface CreateProductData {
   name: string;
